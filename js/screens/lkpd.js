@@ -10,16 +10,16 @@
     const font = (w, s) => `${w} ${s}px Nunito, system-ui, sans-serif`;
     const p = M.state.profile || {};
     const L = [];
-    const add = (t, s = 28, w = 600, c = '#14323A', gap = 10) => L.push({ t, s, w, c, gap });
-    add('SMKS Sentosa · LKPD Bahasa Indonesia: Teks Prosedur', 26, 800, '#0B6F66');
+    const add = (t, s = 28, w = 600, c = '#1E1B4B', gap = 10) => L.push({ t, s, w, c, gap });
+    add('SMKS Sentosa · LKPD Bahasa Indonesia: Teks Prosedur', 26, 800, '#312E81');
     add(C.title, 44, 900);
     add(`Kelompok ${p.kelompok || '-'} · ${p.kelas || '-'} · dikirim oleh ${p.nama || '-'}`, 24, 700, '#5B7279', 4);
     add(`Guru: ${M.SEKOLAH.guru}`, 22, 700, '#5B7279', 24);
-    add('1. Bagian struktur yang tidak ada', 30, 900); add(M.STRUKTUR[C.hilang], 28, 600, '#14323A', 18);
+    add('1. Bagian struktur yang tidak ada', 30, 900); add(M.STRUKTUR[C.hilang], 28, 600, '#1E1B4B', 18);
     add('2. Langkah yang keliru dan perbaikannya', 30, 900);
-    C.salah.forEach((i, j) => { add(`Langkah ${i + 1}: "${C.teks.langkah[i]}"`, 26, 700, '#D93848', 4); add('Perbaikan kelompok: ' + ((d.fix || [])[j] || '-'), 26, 600, '#14323A', 14); });
-    add('3. Kaitan dengan dunia kerja', 30, 900); add(d.kaitan || '-', 26, 600, '#14323A', 18);
-    add('4. Kesimpulan kelompok', 30, 900); add(d.kesimpulan || '-', 26, 600, '#14323A', 18);
+    C.salah.forEach((i, j) => { add(`Langkah ${i + 1}: "${C.teks.langkah[i]}"`, 26, 700, '#D93848', 4); add('Perbaikan kelompok: ' + ((d.fix || [])[j] || '-'), 26, 600, '#1E1B4B', 14); });
+    add('3. Kaitan dengan dunia kerja', 30, 900); add(d.kaitan || '-', 26, 600, '#1E1B4B', 18);
+    add('4. Kesimpulan kelompok', 30, 900); add(d.kesimpulan || '-', 26, 600, '#1E1B4B', 18);
     const wrap = (t, s, w) => {
       ctx.font = font(w, s);
       const words = String(t).split(' '), out = []; let cur = '';
@@ -29,8 +29,8 @@
     };
     const H = P * 2 + 40 + L.reduce((s, l) => s + wrap(l.t, l.s, l.w).length * l.s * 1.35 + l.gap, 0);
     cv.width = W; cv.height = Math.ceil(H);
-    ctx.fillStyle = '#F2F8F7'; ctx.fillRect(0, 0, W, H);
-    ctx.fillStyle = '#0F9488'; ctx.fillRect(0, 0, W, 14);
+    ctx.fillStyle = '#F6F5FB'; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = '#FDE047'; ctx.fillRect(0, 0, W, 14);
     let y = P;
     L.forEach(l => { ctx.font = font(l.w, l.s); ctx.fillStyle = l.c; ctx.textBaseline = 'top'; wrap(l.t, l.s, l.w).forEach(t => { ctx.fillText(t, P, y); y += l.s * 1.35; }); y += l.gap; });
     ctx.font = font(600, 20); ctx.fillStyle = '#8AA1A6';

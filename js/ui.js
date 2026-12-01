@@ -140,15 +140,15 @@ window.MPI = window.MPI || {};
   /* ---------- kepala layar ---------- */
   /* info tiap level: warna banner, perkiraan waktu (total 90 menit), indikator */
   M.LEVEL_META = {
-    kesiapan: { hue: '#2F6FEB', min: 5, ind: 'Prasyarat' },
-    pemantik: { hue: '#E8840C', min: 5, ind: 'Orientasi masalah' },
-    materi: { hue: '#0F9488', min: 15, ind: 'Indikator 1–5' },
+    kesiapan: { hue: '#6366F1', min: 5, ind: 'Prasyarat' },
+    pemantik: { hue: '#EA580C', min: 5, ind: 'Orientasi masalah' },
+    materi: { hue: '#4338CA', min: 15, ind: 'Indikator 1–5' },
     baca: { hue: '#7C3AED', min: 10, ind: 'Indikator 1 & 2' },
-    cermati: { hue: '#D63384', min: 10, ind: 'Indikator 3' },
-    banding: { hue: '#2F6FEB', min: 10, ind: 'Indikator 4 & 5' },
-    lkpd: { hue: '#0E7490', min: 15, ind: 'Indikator 1–5' },
-    evaluasi: { hue: '#B45309', min: 15, ind: 'Indikator 1–5' },
-    refleksi: { hue: '#15985A', min: 5, ind: 'Tindak lanjut' }
+    cermati: { hue: '#DB2777', min: 10, ind: 'Indikator 3' },
+    banding: { hue: '#0EA5E9', min: 10, ind: 'Indikator 4 & 5' },
+    lkpd: { hue: '#9333EA', min: 15, ind: 'Indikator 1–5' },
+    evaluasi: { hue: '#CA8A04', min: 15, ind: 'Indikator 1–5' },
+    refleksi: { hue: '#16A34A', min: 5, ind: 'Tindak lanjut' }
   };
   M.head = (kicker, title, sub) => {
     const def = (M.screens || []).find(s => s.id === M.curId) || {};

@@ -2,13 +2,14 @@
    Naikkan VERSION setiap kali file diperbarui. Cache diberi awalan sendiri agar
    tidak bentrok dengan MPI lain di domain yang sama. */
 const PREFIX = 'mpi-bindo-';
-const VERSION = PREFIX + 'v1';
+const VERSION = PREFIX + 'v2';
 const ASSETS = [
   "./",
   "./index.html",
   "./guru.html",
   "./manifest.webmanifest",
   "./css/style.css",
+  "./css/tema.css",
   "./js/ui.js",
   "./js/extras.js",
   "./js/data.js",
